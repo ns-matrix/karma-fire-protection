@@ -135,6 +135,15 @@
 .float-whatsapp { background: #25D366; }
 .float-whatsapp:hover { background: #1EBE59; }
 
+.float-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  color: #fff;
+}
+.float-instagram:hover {
+  background: linear-gradient(45deg, #f39e43 0%, #ea7349 25%, #e1324d 50%, #d42c6f 75%, #c52391 100%);
+  color: #fff;
+}
+
 .float-top {
   background: var(--charcoal);
   opacity: 0;

@@ -1,0 +1,9 @@
+# WordPress & PHP packages
+php-website/
+wordpress-theme/
+*.zip
+UPLOAD_AND_INSTALLATION_GUIDE.md
+
+# OS files
+Thumbs.db
+.DS_Store

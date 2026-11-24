@@ -11,14 +11,33 @@
   height: var(--header-height);
   display: flex;
   align-items: center;
-  background: transparent;
+  background: rgba(18, 18, 18, 0.98);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
   transition: background-color .3s ease, box-shadow .3s ease, height .3s ease;
 }
 
+body.home .site-header:not(.scrolled) {
+  background: rgba(18, 18, 18, 0.72);
+  box-shadow: none;
+}
+
 .site-header.scrolled {
-  background: rgba(23, 23, 23, 0.97);
+  background: rgba(18, 18, 18, 0.98);
   box-shadow: var(--shadow-md);
   height: 72px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:target,
+#lead-form,
+.form-card,
+[id] {
+  scroll-margin-top: calc(var(--header-height) + 32px);
 }
 
 .header-inner {
